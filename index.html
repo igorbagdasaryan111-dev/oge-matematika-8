@@ -1,0 +1,1538 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ОГЭ по математике №8. Степени и квадратные корни, тренажёр и 41 задание с проверкой ответов и черновиками.">
+<meta name="theme-color" content="#eef8ff">
+<link rel="icon" href="data:,">
+<title>ОГЭ №8 · Степени и корни | igor_exam</title>
+<style>
+:root{color-scheme:light;--ink:#172d46;--muted:#47647c;--blue:#145a94;--line:#cddfee;--pale:#edf7ff;--yellow:#ffe47e;--ok:#196143;--bad:#9a293b;font-family:system-ui,"Segoe UI",sans-serif;color:var(--ink);background:#f5f9fd;font-size:100%;line-height:1.55}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}a{color:var(--blue)}button,input,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.55}button,[role=button],a,input,textarea,summary{touch-action:manipulation}:focus-visible{outline:3px solid #377bb0;outline-offset:3px}[hidden]{display:none!important}
+.wrap{width:min(1060px,calc(100% - 40px));margin:auto}.top{background:#eef8ff;border-bottom:1px solid #d3e6f7}.topbar{display:flex;justify-content:space-between;align-items:center;min-height:65px;border-bottom:1px solid #ccdfef;gap:14px;color:var(--muted);font-size:.9rem}.brand{display:flex;align-items:center;gap:9px;font-size:1.05rem;font-weight:800;color:var(--ink)}.brand i{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#1c639e;color:white;font-family:Georgia,serif;font-weight:700}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:30px;align-items:center;padding:46px 0 51px}.badge{display:inline-block;padding:4px 11px;border-radius:6px;background:var(--yellow);color:#463609;font-size:.875rem;font-weight:750}.hero h1{margin:10px 0 0;font-size:clamp(2.35rem,6vw,4.3rem);line-height:1.02;letter-spacing:-.055em}.hero p{margin:13px 0 20px;color:var(--muted);max-width:37em;font-size:1.075rem}.hero img{width:100%;height:auto;border:1px solid #c9e0f1;border-radius:18px}.buttons{display:flex;flex-wrap:wrap;align-items:center;gap:9px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 15px;border:1px solid #bfd7eb;border-radius:9px;background:#fff;color:#174c76;text-decoration:none;font-weight:730;font-size:.9375rem}.btn:hover{background:#ecf7ff}.primary{background:#155e98;border-color:#155e98;color:white}.primary:hover{background:#114e7e}
+section{padding:31px 0 0;scroll-margin-top:10px}h2{font-size:clamp(1.55rem,3vw,2.02rem);letter-spacing:-.03em;line-height:1.15;margin:0 0 14px}h3{font-size:1.22rem;line-height:1.25;margin:0 0 9px}p{margin:0 0 10px}p:last-child{margin-bottom:0}.lede{color:var(--muted);margin:-3px 0 15px}.panel,.card{border:1px solid var(--line);border-radius:14px;background:white;padding:18px 21px}.theory{display:grid;grid-template-columns:1fr 1fr;gap:12px}.theory ul{margin:9px 0 0;padding-left:1.22em}.theory li+li{margin-top:6px}.key{font-weight:700;color:#174c76}.example{margin-top:11px;background:#f1f8ff;border-radius:9px;padding:9px 12px}.callout{margin-top:12px;background:#fffbea;border-color:#eddfa4}.callout p+p{margin-top:8px}.quiz{background:#eaf5ff}.quiz p{margin:5px 0 10px}.quiz .btn[aria-pressed=true]{background:#cbe5fb;border-color:#6099c4}.feedback{margin:8px 0 0;font-size:.925rem;font-weight:650}.feedback:empty{display:none}.right{color:var(--ok)}.wrong{color:var(--bad)}
+.jump-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin-top:12px}.jump-grid a{display:grid;place-items:center;min-height:44px;border:1px solid #d5e6f3;background:var(--pale);border-radius:8px;text-decoration:none;font-weight:750}.jump-grid a[data-status=entered]{background:#fff7d5;border-color:#e6d080}.jump-grid a[data-status=right]{background:#e2f5e9;color:var(--ok);border-color:#9ed2b3}.jump-grid a[data-status=wrong]{background:#ffedf0;color:var(--bad);border-color:#edb5be}.group-title{margin:24px 0 9px;font-size:1.2rem;color:#244e73}.task{scroll-margin-top:12px;margin:0 0 11px}.task:target{border-color:#70a9d3}.task-head{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:7px}.task-head h3{margin:0}.code{font-size:.875rem;color:var(--muted);text-decoration:none}.condition{margin-bottom:10px}.group-label{text-transform:uppercase;color:#455f77;letter-spacing:.04em;font-size:.875rem;font-weight:760;margin:11px 0 4px}.options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;padding:0;list-style:none}.options li{padding:7px 10px;background:#f0f7fd;border-radius:7px;overflow-wrap:anywhere}.options b{margin-right:5px}.formula{white-space:nowrap}.frac{display:inline-grid;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .13em}.frac span:first-child{border-bottom:1px solid currentColor;padding:0 .14em .06em}.frac span:last-child{padding:.06em .14em 0}
+.figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.figures figure{display:grid;grid-template-rows:auto 1fr;justify-items:center;margin:0;padding:4px 3px 8px;border:1px solid #dfebf5;border-radius:9px;min-width:0}.figures figcaption{font-weight:760;font-size:.9rem;color:#285377}.figures img{display:block;width:100%;height:clamp(98px,20vw,205px);object-fit:contain}.figures a{display:block;width:100%;border-radius:6px}.figures a:hover{background:#f6fbff}.entry{display:flex;align-items:flex-end;flex-wrap:wrap;gap:8px;margin-top:13px}.entry label{display:grid;gap:3px;color:var(--muted);font-size:.875rem;font-weight:650}.entry input{min-height:44px;width:7em;padding:5px 9px;border:1px solid #a8c6dd;border-radius:7px;font-weight:750;color:var(--ink);letter-spacing:.12em;background:white}.entry .btn{font-size:.875rem}.task details{margin-top:9px;border-top:1px solid #e0ebf4;padding-top:7px}.task summary{cursor:pointer;color:var(--blue);font-weight:700}.solution p{margin-top:6px}.draft textarea{display:block;width:100%;min-height:76px;margin-top:7px;padding:8px;border-radius:7px;border:1px solid #a8c6dd;resize:vertical;color:var(--ink)}
+dialog{border:1px solid var(--line);border-radius:12px;max-width:calc(100% - 24px);padding:13px 15px;color:var(--ink)}dialog::backdrop{background:#142b46b5}dialog img{display:block;width:min(75vw,540px);height:min(62vh,540px);object-fit:contain;margin-bottom:9px}dialog form{text-align:right}.result-panel{margin-top:17px}.result-panel p{margin-top:7px}footer{padding:24px 0 35px;font-size:.875rem;color:var(--muted)}noscript{display:block;padding:10px;background:#fffbea}
+@media(max-width:680px){.wrap{width:calc(100% - 26px)}.hero{grid-template-columns:1fr;gap:14px;padding:26px 0 30px}.hero img{display:none}.hero p{font-size:1rem}.theory{grid-template-columns:1fr}.jump-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.panel,.card{padding:14px}.options{grid-template-columns:1fr;gap:4px}.options li{padding:5px 9px}.figures{gap:4px}.figures figure{padding:2px 1px 4px}.figures img{height:clamp(80px,25vw,145px)}.task-head{flex-wrap:wrap}}
+.ink-tools{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:5px 7px;margin:7px 0;padding:4px 0;background:#fff}.ink-tools .btn{min-height:44px;padding:6px 10px;font-size:.875rem}.ink-tools .btn[aria-pressed=true]{color:white;background:#155e98;border-color:#155e98}
+.ink-area{position:relative}.condition-sheet{padding:11px;border:1px solid #dae8f4;border-radius:9px;background:#fbfdff}.condition-sheet .figures figure{background:#fff}
+.ink-layer{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;z-index:1;overflow:hidden;border-radius:inherit}
+.task[data-ink-mode=pen] .ink-layer,.task[data-ink-mode=marker] .ink-layer,.task[data-ink-mode=eraser] .ink-layer{pointer-events:auto;touch-action:none;cursor:crosshair;user-select:none}
+.task[data-ink-mode=eraser] .ink-layer{cursor:cell}.task[data-ink-mode]:not([data-ink-mode=scroll]) .ink-area{outline:1px solid #6ba2cd;outline-offset:1px}
+.draft-heading{display:flex;flex-wrap:wrap;gap:3px 10px;align-items:baseline;margin:13px 0 5px;color:var(--muted);font-size:.875rem}.draft-heading h4{color:var(--ink);font-size:1rem;margin:0}
+.work-grid{min-height:220px;border:1px solid #c1dbef;border-radius:9px;background-color:#fbfdff;background-image:linear-gradient(90deg,#deebf7 1px,transparent 1px),linear-gradient(#deebf7 1px,transparent 1px);background-size:20px 20px}
+@media(max-width:680px){.condition-sheet{padding:9px 6px}.work-grid{min-height:190px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero{grid-template-columns:minmax(0,1fr) 315px}
+.hero-math{display:grid;place-items:center;gap:12px;padding:24px 16px;border:1px solid #c9e0f1;border-radius:18px;background-color:#f8fcff;background-image:linear-gradient(90deg,#e1edf7 1px,transparent 1px),linear-gradient(#e1edf7 1px,transparent 1px);background-size:20px 20px;transform:rotate(-2deg)}
+.hero-math math{font-size:2rem;color:#164e80;line-height:1.55}.hero-math div+div math{font-size:1.42rem;color:#73540d}
+.hero h1{max-width:12ch}.hero .badge{margin-bottom:3px}
+.theory math{font-size:1.12em}.theory{align-items:stretch}.theory .card{min-width:0}
+.condition-sheet{padding:10px 13px;background:#f5faff}
+.condition-sheet p{margin:0;color:#253f5a}.expression{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;min-height:43px;padding:4px 0 2px}
+.expression>math{font-size:clamp(1.38rem,5.6vw,1.8rem);flex:none}.expression .given{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.22em;font-size:1rem}
+.given math{font-size:1.15em}
+.work-grid{min-height:185px}.entry input{width:9em;letter-spacing:normal}.entry input::placeholder{font-weight:500;color:#566f83}
+.solution strong{color:var(--ink)}.solution p+p{margin-top:5px}
+.jump-grid{grid-template-columns:repeat(10,minmax(0,1fr))}.report{margin:8px 0 0}.report:empty{display:none}.check-summary{margin-bottom:18px}
+.quiz-meta{font-size:.875rem;color:var(--muted);font-weight:700}.quiz .quiz-prompt{margin-top:0;font-size:1.14rem}.quiz-next{margin-top:9px}
+.ink-tools .btn:disabled{opacity:.55}.group-title{margin-top:28px}
+@media(max-width:680px){.hero{grid-template-columns:1fr}.hero-math{display:none}.jump-grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.jump-grid a{min-height:40px}.work-grid{min-height:170px}.condition-sheet{padding:10px}.entry input{width:8em}}
+@media(max-width:359px){.jump-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="topbar"><span class="brand"><i aria-hidden="true">i</i>igor_exam</span><span>ОГЭ · Математика</span></div>
+  <div class="hero">
+    <div><span class="badge">Задание №8</span><h1>Степени и корни</h1>
+      <p>Короткий конспект, мини-тренажёр и 41 задание из подборки по банку ФИПИ.</p>
+      <nav class="buttons" aria-label="Разделы домашней работы"><a class="btn primary" href="#tasks">К заданиям</a><a class="btn" href="#theory">К конспекту</a><a class="btn" href="homework.pdf" download>Скачать PDF</a></nav>
+    </div>
+    <div class="hero-math" aria-hidden="true">
+      <div><math><mfrac><mrow><msup><mn>2</mn><mn>3</mn></msup><mo>·</mo><msup><mn>2</mn><mn>5</mn></msup></mrow><msup><mn>2</mn><mn>6</mn></msup></mfrac><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup></math></div>
+      <div><math><msqrt><msup><mi>x</mi><mn>2</mn></msup></msqrt><mo>=</mo><mo>|</mo><mi>x</mi><mo>|</mo></math></div>
+    </div>
+  </div>
+</div></header>
+<main class="wrap">
+  <section id="theory" aria-labelledby="theory-title">
+    <h2 id="theory-title">Короткий конспект</h2>
+    <div class="theory">
+      <article class="card"><h3>Степени</h3><ul>
+        <li><b>Одинаковые основания.</b> При умножении показатели складывай, при делении вычитай. При возведении степени в степень показатели перемножай.</li>
+        <li><b>Отрицательный показатель.</b> a⁻ⁿ = 1/aⁿ при a ≠ 0. Например, 4⁻² = 1/16.</li>
+        <li><b>Разные основания.</b> Попробуй привести их к одному основанию. Например, 27 = 3³ и 81 = 3⁴.</li>
+      </ul><p class="example"><b>Пример.</b> (3²)⁴ / 3⁵ = 3⁸ / 3⁵ = 3³ = 27.</p></article>
+      <article class="card"><h3>Квадратные корни</h3><ul>
+        <li><b>Произведение.</b> √a · √b = √(ab) при a ≥ 0 и b ≥ 0.</li>
+        <li><b>Частное.</b> √a / √b = √(a/b) при a ≥ 0 и b &gt; 0.</li>
+        <li><b>Квадрат под корнем.</b> √(x²) = |x|. Например, √((−5)²) = 5.</li>
+      </ul><p class="example"><b>Пример.</b> √12 · √3 = √36 = 6.</p></article>
+      <article class="card"><h3>Формулы сокращённого умножения</h3><ul>
+        <li>(a + b)² = a² + 2ab + b².</li>
+        <li>(a − b)² = a² − 2ab + b².</li>
+        <li>(a − b)(a + b) = a² − b².</li>
+      </ul><p class="example"><b>Пример.</b> (√7 − √2)(√7 + √2) = 7 − 2 = 5.</p></article>
+      <article class="card"><h3>Выражения с буквами</h3><p>Сначала упрости выражение, затем подставь данные числа. Если под корнем полный квадрат, возьми модуль выражения в скобках.</p>
+      <p class="example"><b>Пример.</b> √(a² + 6a + 9) = |a + 3|. При a = −5 получаем |−5 + 3| = 2.</p></article>
+    </div>
+  </section>
+  <section id="practice" aria-labelledby="practice-title">
+    <h2 id="practice-title">Мини-тренажёр</h2>
+    <div class="panel quiz"><div id="quiz-content"></div><p class="feedback" id="quiz-feedback" role="status"></p><button class="btn quiz-next" type="button" id="quiz-next">Следующий вопрос</button></div>
+  </section>
+  <section id="tasks" aria-labelledby="tasks-title">
+    <h2 id="tasks-title">Домашняя работа</h2>
+    <p class="lede">Впиши число. Для десятичной дроби подойдёт запятая или точка. Ручкой и маркером можно писать прямо по условию и в черновике. Для обычной прокрутки выбери «Прокрутка».</p>
+    <div class="panel check-summary">
+      <div class="buttons"><strong id="progress" aria-live="polite">Заполнено 0 из 41</strong><button type="button" class="btn primary" data-check-all>Проверить всю работу</button></div>
+      <p class="report" role="status"></p>
+      <nav class="jump-grid" aria-label="Номера заданий"><a id="jump-1" href="#task-1" aria-label="Задание 1">1</a>
+<a id="jump-2" href="#task-2" aria-label="Задание 2">2</a>
+<a id="jump-3" href="#task-3" aria-label="Задание 3">3</a>
+<a id="jump-4" href="#task-4" aria-label="Задание 4">4</a>
+<a id="jump-5" href="#task-5" aria-label="Задание 5">5</a>
+<a id="jump-6" href="#task-6" aria-label="Задание 6">6</a>
+<a id="jump-7" href="#task-7" aria-label="Задание 7">7</a>
+<a id="jump-8" href="#task-8" aria-label="Задание 8">8</a>
+<a id="jump-9" href="#task-9" aria-label="Задание 9">9</a>
+<a id="jump-10" href="#task-10" aria-label="Задание 10">10</a>
+<a id="jump-11" href="#task-11" aria-label="Задание 11">11</a>
+<a id="jump-12" href="#task-12" aria-label="Задание 12">12</a>
+<a id="jump-13" href="#task-13" aria-label="Задание 13">13</a>
+<a id="jump-14" href="#task-14" aria-label="Задание 14">14</a>
+<a id="jump-15" href="#task-15" aria-label="Задание 15">15</a>
+<a id="jump-16" href="#task-16" aria-label="Задание 16">16</a>
+<a id="jump-17" href="#task-17" aria-label="Задание 17">17</a>
+<a id="jump-18" href="#task-18" aria-label="Задание 18">18</a>
+<a id="jump-19" href="#task-19" aria-label="Задание 19">19</a>
+<a id="jump-20" href="#task-20" aria-label="Задание 20">20</a>
+<a id="jump-21" href="#task-21" aria-label="Задание 21">21</a>
+<a id="jump-22" href="#task-22" aria-label="Задание 22">22</a>
+<a id="jump-23" href="#task-23" aria-label="Задание 23">23</a>
+<a id="jump-24" href="#task-24" aria-label="Задание 24">24</a>
+<a id="jump-25" href="#task-25" aria-label="Задание 25">25</a>
+<a id="jump-26" href="#task-26" aria-label="Задание 26">26</a>
+<a id="jump-27" href="#task-27" aria-label="Задание 27">27</a>
+<a id="jump-28" href="#task-28" aria-label="Задание 28">28</a>
+<a id="jump-29" href="#task-29" aria-label="Задание 29">29</a>
+<a id="jump-30" href="#task-30" aria-label="Задание 30">30</a>
+<a id="jump-31" href="#task-31" aria-label="Задание 31">31</a>
+<a id="jump-32" href="#task-32" aria-label="Задание 32">32</a>
+<a id="jump-33" href="#task-33" aria-label="Задание 33">33</a>
+<a id="jump-34" href="#task-34" aria-label="Задание 34">34</a>
+<a id="jump-35" href="#task-35" aria-label="Задание 35">35</a>
+<a id="jump-36" href="#task-36" aria-label="Задание 36">36</a>
+<a id="jump-37" href="#task-37" aria-label="Задание 37">37</a>
+<a id="jump-38" href="#task-38" aria-label="Задание 38">38</a>
+<a id="jump-39" href="#task-39" aria-label="Задание 39">39</a>
+<a id="jump-40" href="#task-40" aria-label="Задание 40">40</a>
+<a id="jump-41" href="#task-41" aria-label="Задание 41">41</a></nav>
+    </div>
+    <noscript>Для проверки, рисования и сохранения ответов включи JavaScript.</noscript>
+    <h3 class="group-title">Степени с числами</h3>
+<article class="card task" id="task-1" data-id="1" data-answer="81" aria-labelledby="title-1">
+  <div class="task-head"><h3 id="title-1">Задание 1</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 1" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mn>9</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup><mo>·</mo><msup><mn>9</mn><mn>15</mn></msup></mrow><mrow><msup><mn>9</mn><mn>7</mn></msup></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 1" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 1" aria-describedby="feedback-1"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-1"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 81.</strong></p><p>9^(−6 + 15 − 7) = 9² = 81.</p></details>
+</article>
+<article class="card task" id="task-2" data-id="2" data-answer="11" aria-labelledby="title-2">
+  <div class="task-head"><h3 id="title-2">Задание 2</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 2" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mn>11</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup><mo>·</mo><msup><mn>11</mn><mn>12</mn></msup></mrow><mrow><msup><mn>11</mn><mn>8</mn></msup></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 2" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 2" aria-describedby="feedback-2"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-2"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 11.</strong></p><p>11^(−3 + 12 − 8) = 11¹ = 11.</p></details>
+</article>
+<article class="card task" id="task-3" data-id="3" data-answer="27" aria-labelledby="title-3">
+  <div class="task-head"><h3 id="title-3">Задание 3</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 3" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mn>3</mn><mn>7</mn></msup></mrow><mrow><mn>81</mn></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 3" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 3" aria-describedby="feedback-3"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-3"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 27.</strong></p><p>81 = 3⁴, поэтому 3⁷ / 3⁴ = 3³ = 27.</p></details>
+</article>
+<article class="card task" id="task-4" data-id="4" data-answer="9" aria-labelledby="title-4">
+  <div class="task-head"><h3 id="title-4">Задание 4</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 4" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mn>3</mn><mn>5</mn></msup></mrow><mrow><mn>27</mn></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 4" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 4" aria-describedby="feedback-4"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-4"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 9.</strong></p><p>27 = 3³, поэтому 3⁵ / 3³ = 3² = 9.</p></details>
+</article>
+<article class="card task" id="task-5" data-id="5" data-answer="4" aria-labelledby="title-5">
+  <div class="task-head"><h3 id="title-5">Задание 5</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 5" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msup><mn>4</mn><mrow><mo>−</mo><mn>10</mn></mrow></msup></mrow></mfrac><mo>·</mo><mfrac><mrow><mn>1</mn></mrow><mrow><msup><mn>4</mn><mn>9</mn></msup></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 5" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 5" aria-describedby="feedback-5"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-5"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 4.</strong></p><p>Первый множитель равен 4¹⁰. Тогда 4¹⁰ / 4⁹ = 4.</p></details>
+</article>
+<article class="card task" id="task-6" data-id="6" data-answer="9" aria-labelledby="title-6">
+  <div class="task-head"><h3 id="title-6">Задание 6</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 6" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mrow><mo>(</mo><msup><mn>3</mn><mn>7</mn></msup><mo>)</mo></mrow><mrow><mo>−</mo><mn>2</mn></mrow></msup></mrow><mrow><msup><mn>3</mn><mrow><mo>−</mo><mn>16</mn></mrow></msup></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 6" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 6" aria-describedby="feedback-6"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-6"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 9.</strong></p><p>(3⁷)⁻² = 3⁻¹⁴. Вычитаем показатель знаменателя и получаем −14 − (−16) = 2. Ответ равен 3² = 9.</p></details>
+</article>
+<article class="card task" id="task-7" data-id="7" data-answer="81" aria-labelledby="title-7">
+  <div class="task-head"><h3 id="title-7">Задание 7</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 7" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mrow><mo>(</mo><msup><mn>9</mn><mn>3</mn></msup><mo>)</mo></mrow><mrow><mo>−</mo><mn>4</mn></mrow></msup></mrow><mrow><msup><mn>9</mn><mrow><mo>−</mo><mn>14</mn></mrow></msup></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 7" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 7" aria-describedby="feedback-7"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-7"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 81.</strong></p><p>(9³)⁻⁴ = 9⁻¹². Вычитаем показатель знаменателя и получаем −12 − (−14) = 2. Ответ равен 9² = 81.</p></details>
+</article>
+<article class="card task" id="task-8" data-id="8" data-answer="81" aria-labelledby="title-8">
+  <div class="task-head"><h3 id="title-8">Задание 8</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 8" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msup><mn>3</mn><mrow><mo>−</mo><mn>8</mn></mrow></msup><mo>·</mo><msup><mrow><mo>(</mo><msup><mn>3</mn><mn>6</mn></msup><mo>)</mo></mrow><mn>2</mn></msup></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 8" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 8" aria-describedby="feedback-8"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-8"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 81.</strong></p><p>Сначала (3⁶)² = 3¹². Затем 3⁻⁸ · 3¹² = 3⁴ = 81.</p></details>
+</article>
+<article class="card task" id="task-9" data-id="9" data-answer="25" aria-labelledby="title-9">
+  <div class="task-head"><h3 id="title-9">Задание 9</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 9" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mrow><mo>(</mo><mn>5</mn><mo>·</mo><mn>7</mn><mo>)</mo></mrow><mn>6</mn></msup></mrow><mrow><msup><mn>5</mn><mn>4</mn></msup><mo>·</mo><msup><mn>7</mn><mn>6</mn></msup></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 9" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 9" aria-describedby="feedback-9"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-9"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 25.</strong></p><p>Раскрываем (5 · 7)⁶ как 5⁶ · 7⁶. Сокращаем 7⁶ и получаем 5⁶ / 5⁴ = 25.</p></details>
+</article>
+<article class="card task" id="task-10" data-id="10" data-answer="49" aria-labelledby="title-10">
+  <div class="task-head"><h3 id="title-10">Задание 10</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 10" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msup><mn>7</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup><mo>·</mo><msup><mrow><mo>(</mo><msup><mn>7</mn><mn>2</mn></msup><mo>)</mo></mrow><mn>4</mn></msup></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 10" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 10" aria-describedby="feedback-10"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-10"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 49.</strong></p><p>(7²)⁴ = 7⁸, поэтому 7⁻⁶ · 7⁸ = 7² = 49.</p></details>
+</article>
+<article class="card task" id="task-11" data-id="11" data-answer="50" aria-labelledby="title-11">
+  <div class="task-head"><h3 id="title-11">Задание 11</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 11" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mn>10</mn><mn>6</mn></msup></mrow><mrow><msup><mn>2</mn><mn>5</mn></msup><mo>·</mo><msup><mn>5</mn><mn>4</mn></msup></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 11" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 11" aria-describedby="feedback-11"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-11"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 50.</strong></p><p>10⁶ = 2⁶ · 5⁶. После сокращения остаётся 2 · 5² = 50.</p></details>
+</article>
+<article class="card task" id="task-12" data-id="12" data-answer="36" aria-labelledby="title-12">
+  <div class="task-head"><h3 id="title-12">Задание 12</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 12" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mn>6</mn><mn>12</mn></msup><mo>·</mo><msup><mn>11</mn><mn>10</mn></msup></mrow><mrow><msup><mn>66</mn><mn>10</mn></msup></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 12" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 12" aria-describedby="feedback-12"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-12"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 36.</strong></p><p>66¹⁰ = 6¹⁰ · 11¹⁰. Сокращаем 11¹⁰ и делим 6¹² на 6¹⁰. Остаётся 6² = 36.</p></details>
+</article>
+<h3 class="group-title">Степени с буквами</h3>
+<article class="card task" id="task-13" data-id="13" data-answer="64" aria-labelledby="title-13">
+  <div class="task-head"><h3 id="title-13">Задание 13</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 13" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mi>a</mi><mn>9</mn></msup><mo>·</mo><msup><mi>a</mi><mn>12</mn></msup></mrow><mrow><msup><mi>a</mi><mn>18</mn></msup></mrow></mfrac></mrow></math><span class="given">при <math><mrow><mi>a</mi><mo>=</mo><mn>4</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 13" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 13" aria-describedby="feedback-13"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-13"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 64.</strong></p><p>Собираем степени с основанием a. Показатель равен 9 + 12 − 18 = 3. Подставляем a = 4 и получаем 4³ = 64.</p></details>
+</article>
+<article class="card task" id="task-14" data-id="14" data-answer="16" aria-labelledby="title-14">
+  <div class="task-head"><h3 id="title-14">Задание 14</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 14" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mrow><mo>(</mo><msup><mi>a</mi><mn>5</mn></msup><mo>)</mo></mrow><mn>4</mn></msup></mrow><mrow><msup><mi>a</mi><mn>16</mn></msup></mrow></mfrac></mrow></math><span class="given">при <math><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 14" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 14" aria-describedby="feedback-14"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-14"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 16.</strong></p><p>Показатель числителя равен 5 · 4 = 20. После деления остаётся a⁴. При a = 2 это 16.</p></details>
+</article>
+<article class="card task" id="task-15" data-id="15" data-answer="32" aria-labelledby="title-15">
+  <div class="task-head"><h3 id="title-15">Задание 15</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 15" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msup><mi>a</mi><mn>8</mn></msup><mo>·</mo><msup><mi>a</mi><mn>17</mn></msup><mo>:</mo><msup><mi>a</mi><mn>20</mn></msup></mrow></math><span class="given">при <math><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 15" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 15" aria-describedby="feedback-15"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-15"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 32.</strong></p><p>Показатель равен 8 + 17 − 20 = 5. Подставляем a = 2 и получаем 2⁵ = 32.</p></details>
+</article>
+<article class="card task" id="task-16" data-id="16" data-answer="32" aria-labelledby="title-16">
+  <div class="task-head"><h3 id="title-16">Задание 16</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 16" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mrow><mo>(</mo><msup><mi>a</mi><mn>9</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>·</mo><msup><mi>a</mi><mn>7</mn></msup></mrow><mrow><msup><mi>a</mi><mn>29</mn></msup></mrow></mfrac></mrow></math><span class="given">при <math><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 16" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 16" aria-describedby="feedback-16"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-16"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 32.</strong></p><p>Показатель равен 9 · 3 + 7 − 29 = 5. При a = 2 ответ равен 2⁵ = 32.</p></details>
+</article>
+<article class="card task" id="task-17" data-id="17" data-answer="32" aria-labelledby="title-17">
+  <div class="task-head"><h3 id="title-17">Задание 17</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 17" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msup><mrow><mo>(</mo><msup><mi>a</mi><mn>4</mn></msup><mo>)</mo></mrow><mrow><mo>−</mo><mn>3</mn></mrow></msup><mo>:</mo><msup><mi>a</mi><mrow><mo>−</mo><mn>17</mn></mrow></msup></mrow></math><span class="given">при <math><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 17" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 17" aria-describedby="feedback-17"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-17"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 32.</strong></p><p>Показатель числителя равен 4 · (−3) = −12. При делении получаем a^(−12 − (−17)) = a⁵ = 32.</p></details>
+</article>
+<article class="card task" id="task-18" data-id="18" data-answer="12.5" aria-labelledby="title-18">
+  <div class="task-head"><h3 id="title-18">Задание 18</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 18" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mi>a</mi><mn>12</mn></msup><mo>·</mo><msup><mrow><mo>(</mo><msup><mi>b</mi><mn>5</mn></msup><mo>)</mo></mrow><mn>3</mn></msup></mrow><mrow><msup><mrow><mo>(</mo><mi>a</mi><mi>b</mi><mo>)</mo></mrow><mn>13</mn></msup></mrow></mfrac></mrow></math><span class="given">при <math><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow></math>и<math><mrow><mi>b</mi><mo>=</mo><mn>5</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 18" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 18" aria-describedby="feedback-18"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-18"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 12,5.</strong></p><p>Числитель равен a¹²b¹⁵, знаменатель — a¹³b¹³. После сокращения остаётся b² / a = 25 / 2 = 12,5.</p></details>
+</article>
+<article class="card task" id="task-19" data-id="19" data-answer="49" aria-labelledby="title-19">
+  <div class="task-head"><h3 id="title-19">Задание 19</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 19" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msup><mi>a</mi><mrow><mo>−</mo><mn>13</mn></mrow></msup><mo>·</mo><msup><mrow><mo>(</mo><msup><mi>a</mi><mn>5</mn></msup><mo>)</mo></mrow><mn>3</mn></msup></mrow></math><span class="given">при <math><mrow><mi>a</mi><mo>=</mo><mn>7</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 19" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 19" aria-describedby="feedback-19"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-19"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 49.</strong></p><p>Показатель равен −13 + 5 · 3 = 2. Подставляем a = 7 и получаем 49.</p></details>
+</article>
+<h3 class="group-title">Квадратные корни</h3>
+<article class="card task" id="task-20" data-id="20" data-answer="64" aria-labelledby="title-20">
+  <div class="task-head"><h3 id="title-20">Задание 20</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 20" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msqrt><mrow><msup><mn>8</mn><mn>4</mn></msup></mrow></msqrt></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 20" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 20" aria-describedby="feedback-20"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-20"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 64.</strong></p><p>8⁴ = (8²)², а 8² положительно. Поэтому √(8⁴) = 8² = 64.</p></details>
+</article>
+<article class="card task" id="task-21" data-id="21" data-answer="0.8" aria-labelledby="title-21">
+  <div class="task-head"><h3 id="title-21">Задание 21</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 21" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msup><mrow><mo>(</mo><mn>4</mn><msqrt><mrow><mn>3</mn></mrow></msqrt><mo>)</mo></mrow><mn>2</mn></msup></mrow><mrow><mn>60</mn></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 21" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 21" aria-describedby="feedback-21"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-21"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 0,8.</strong></p><p>(4√3)² = 16 · 3 = 48. Делим на 60 и получаем 0,8.</p></details>
+</article>
+<article class="card task" id="task-22" data-id="22" data-answer="6" aria-labelledby="title-22">
+  <div class="task-head"><h3 id="title-22">Задание 22</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 22" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><mn>72</mn></mrow><mrow><msup><mrow><mo>(</mo><mn>2</mn><msqrt><mrow><mn>3</mn></mrow></msqrt><mo>)</mo></mrow><mn>2</mn></msup></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 22" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 22" aria-describedby="feedback-22"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-22"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 6.</strong></p><p>(2√3)² = 4 · 3 = 12. Делим 72 на 12 и получаем 6.</p></details>
+</article>
+<article class="card task" id="task-23" data-id="23" data-answer="6" aria-labelledby="title-23">
+  <div class="task-head"><h3 id="title-23">Задание 23</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 23" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msqrt><mrow><mn>51</mn></mrow></msqrt><mo>·</mo><msqrt><mrow><mn>12</mn></mrow></msqrt></mrow><mrow><msqrt><mrow><mn>17</mn></mrow></msqrt></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 23" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 23" aria-describedby="feedback-23"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-23"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 6.</strong></p><p>Объединяем под одним корнем. Под корнем 51 · 12 / 17 = 36, поэтому ответ 6.</p></details>
+</article>
+<article class="card task" id="task-24" data-id="24" data-answer="7" aria-labelledby="title-24">
+  <div class="task-head"><h3 id="title-24">Задание 24</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 24" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><msqrt><mrow><mn>35</mn></mrow></msqrt><mo>·</mo><msqrt><mrow><mn>21</mn></mrow></msqrt></mrow><mrow><msqrt><mrow><mn>15</mn></mrow></msqrt></mrow></mfrac></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 24" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 24" aria-describedby="feedback-24"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-24"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 7.</strong></p><p>Объединяем под одним корнем. Под корнем 35 · 21 / 15 = 49, поэтому ответ 7.</p></details>
+</article>
+<article class="card task" id="task-25" data-id="25" data-answer="252" aria-labelledby="title-25">
+  <div class="task-head"><h3 id="title-25">Задание 25</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 25" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mn>9</mn><msqrt><mrow><mn>7</mn></mrow></msqrt><mo>·</mo><mn>2</mn><msqrt><mrow><mn>2</mn></mrow></msqrt><mo>·</mo><msqrt><mrow><mn>14</mn></mrow></msqrt></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 25" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 25" aria-describedby="feedback-25"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-25"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 252.</strong></p><p>Выносим 9 · 2 = 18. Произведение под корнем равно 7 · 2 · 14 = 14². Получаем 18 · 14 = 252.</p></details>
+</article>
+<article class="card task" id="task-26" data-id="26" data-answer="420" aria-labelledby="title-26">
+  <div class="task-head"><h3 id="title-26">Задание 26</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 26" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mn>7</mn><msqrt><mrow><mn>15</mn></mrow></msqrt><mo>·</mo><mn>2</mn><msqrt><mrow><mn>2</mn></mrow></msqrt><mo>·</mo><msqrt><mrow><mn>30</mn></mrow></msqrt></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 26" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 26" aria-describedby="feedback-26"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-26"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 420.</strong></p><p>Выносим 7 · 2 = 14. Произведение под корнем равно 15 · 2 · 30 = 30². Получаем 14 · 30 = 420.</p></details>
+</article>
+<article class="card task" id="task-27" data-id="27" data-answer="32" aria-labelledby="title-27">
+  <div class="task-head"><h3 id="title-27">Задание 27</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 27" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msqrt><mrow><msup><mn>4</mn><mn>5</mn></msup></mrow></msqrt></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 27" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 27" aria-describedby="feedback-27"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-27"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 32.</strong></p><p>4⁵ = (2²)⁵ = 2¹⁰. Квадратный корень равен 2⁵ = 32.</p></details>
+</article>
+<article class="card task" id="task-28" data-id="28" data-answer="270" aria-labelledby="title-28">
+  <div class="task-head"><h3 id="title-28">Задание 28</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 28" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msqrt><mrow><mn>45</mn><mo>·</mo><mn>27</mn></mrow></msqrt><mo>·</mo><msqrt><mrow><mn>60</mn></mrow></msqrt></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 28" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 28" aria-describedby="feedback-28"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-28"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 270.</strong></p><p>45 · 27 · 60 = (3² · 5) · 3³ · (2² · 3 · 5) = 2² · 3⁶ · 5². Извлекаем корень и получаем 2 · 27 · 5 = 270.</p></details>
+</article>
+<article class="card task" id="task-29" data-id="29" data-answer="42" aria-labelledby="title-29">
+  <div class="task-head"><h3 id="title-29">Задание 29</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 29" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msqrt><mrow><mn>7</mn><mo>·</mo><mn>12</mn></mrow></msqrt><mo>·</mo><msqrt><mrow><mn>21</mn></mrow></msqrt></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 29" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 29" aria-describedby="feedback-29"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-29"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 42.</strong></p><p>7 · 12 · 21 = 7 · (4 · 3) · (3 · 7) = (2 · 3 · 7)². Квадратный корень равен 42.</p></details>
+</article>
+<h3 class="group-title">Скобки и формулы</h3>
+<article class="card task" id="task-30" data-id="30" data-answer="11" aria-labelledby="title-30">
+  <div class="task-head"><h3 id="title-30">Задание 30</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 30" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mrow><mo>(</mo><msqrt><mrow><mn>13</mn></mrow></msqrt><mo>−</mo><msqrt><mrow><mn>2</mn></mrow></msqrt><mo>)</mo></mrow><mrow><mo>(</mo><msqrt><mrow><mn>13</mn></mrow></msqrt><mo>+</mo><msqrt><mrow><mn>2</mn></mrow></msqrt><mo>)</mo></mrow></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 30" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 30" aria-describedby="feedback-30"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-30"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 11.</strong></p><p>По формуле разности квадратов (√13)² − (√2)² = 13 − 2 = 11.</p></details>
+</article>
+<article class="card task" id="task-31" data-id="31" data-answer="6" aria-labelledby="title-31">
+  <div class="task-head"><h3 id="title-31">Задание 31</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 31" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mrow><mo>(</mo><msqrt><mrow><mn>32</mn></mrow></msqrt><mo>−</mo><msqrt><mrow><mn>2</mn></mrow></msqrt><mo>)</mo></mrow><mo>·</mo><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 31" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 31" aria-describedby="feedback-31"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-31"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 6.</strong></p><p>Раскрываем скобки и получаем √(32 · 2) − (√2)² = 8 − 2 = 6.</p></details>
+</article>
+<article class="card task" id="task-32" data-id="32" data-answer="9" aria-labelledby="title-32">
+  <div class="task-head"><h3 id="title-32">Задание 32</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 32" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mrow><mo>(</mo><msqrt><mrow><mn>48</mn></mrow></msqrt><mo>−</mo><msqrt><mrow><mn>3</mn></mrow></msqrt><mo>)</mo></mrow><mo>·</mo><msqrt><mrow><mn>3</mn></mrow></msqrt></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 32" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 32" aria-describedby="feedback-32"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-32"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 9.</strong></p><p>Раскрываем скобки и получаем √(48 · 3) − (√3)² = 12 − 3 = 9.</p></details>
+</article>
+<article class="card task" id="task-33" data-id="33" data-answer="67" aria-labelledby="title-33">
+  <div class="task-head"><h3 id="title-33">Задание 33</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 33" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msup><mrow><mo>(</mo><msqrt><mrow><mn>42</mn></mrow></msqrt><mo>−</mo><mn>5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>10</mn><msqrt><mrow><mn>42</mn></mrow></msqrt></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 33" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 33" aria-describedby="feedback-33"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-33"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 67.</strong></p><p>Квадрат разности равен 42 − 10√42 + 25. После сложения с 10√42 остаётся 42 + 25 = 67.</p></details>
+</article>
+<article class="card task" id="task-34" data-id="34" data-answer="19" aria-labelledby="title-34">
+  <div class="task-head"><h3 id="title-34">Задание 34</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 34" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msup><mrow><mo>(</mo><msqrt><mrow><mn>15</mn></mrow></msqrt><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn><msqrt><mrow><mn>15</mn></mrow></msqrt></mrow></math></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 34" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 34" aria-describedby="feedback-34"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-34"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 19.</strong></p><p>Квадрат разности равен 15 − 4√15 + 4. После сложения с 4√15 остаётся 15 + 4 = 19.</p></details>
+</article>
+<h3 class="group-title">Корни с буквами</h3>
+<article class="card task" id="task-35" data-id="35" data-answer="125" aria-labelledby="title-35">
+  <div class="task-head"><h3 id="title-35">Задание 35</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 35" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msqrt><mrow><msup><mrow><mo>(</mo><mo>−</mo><mi>b</mi><mo>)</mo></mrow><mn>4</mn></msup><mo>·</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt></mrow></math><span class="given">при <math><mrow><mi>b</mi><mo>=</mo><mn>5</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 35" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 35" aria-describedby="feedback-35"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-35"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 125.</strong></p><p>(−b)⁴ · b² = b⁶. При b = 5 квадратный корень из b⁶ равен 5³ = 125.</p></details>
+</article>
+<article class="card task" id="task-36" data-id="36" data-answer="40.5" aria-labelledby="title-36">
+  <div class="task-head"><h3 id="title-36">Задание 36</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 36" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msqrt><mrow><mfrac><mrow><msup><mi>b</mi><mn>20</mn></msup></mrow><mrow><mn>4</mn><msup><mi>b</mi><mn>16</mn></msup></mrow></mfrac></mrow></msqrt></mrow></math><span class="given">при <math><mrow><mi>b</mi><mo>=</mo><mn>9</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 36" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 36" aria-describedby="feedback-36"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-36"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 40,5.</strong></p><p>После сокращения под корнем b⁴ / 4. Извлекаем корень и получаем b² / 2 = 81 / 2 = 40,5.</p></details>
+</article>
+<article class="card task" id="task-37" data-id="37" data-answer="216" aria-labelledby="title-37">
+  <div class="task-head"><h3 id="title-37">Задание 37</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 37" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msqrt><mrow><mn>0,25</mn><msup><mi>m</mi><mn>6</mn></msup><msup><mi>n</mi><mn>4</mn></msup></mrow></msqrt></mrow></math><span class="given">при <math><mrow><mi>m</mi><mo>=</mo><mn>3</mn></mrow></math>и<math><mrow><mi>n</mi><mo>=</mo><mn>4</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 37" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 37" aria-describedby="feedback-37"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-37"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 216.</strong></p><p>При положительных m и n квадратный корень равен 0,5 · m³ · n². Считаем 0,5 · 27 · 16 = 216.</p></details>
+</article>
+<article class="card task" id="task-38" data-id="38" data-answer="8" aria-labelledby="title-38">
+  <div class="task-head"><h3 id="title-38">Задание 38</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 38" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msqrt><mrow><mfrac><mrow><msup><mi>a</mi><mn>6</mn></msup></mrow><mrow><mn>4</mn><msup><mi>b</mi><mn>4</mn></msup></mrow></mfrac></mrow></msqrt></mrow></math><span class="given">при <math><mrow><mi>a</mi><mo>=</mo><mn>4</mn></mrow></math>и<math><mrow><mi>b</mi><mo>=</mo><mn>2</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 38" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 38" aria-describedby="feedback-38"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-38"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 8.</strong></p><p>При заданных положительных a и b получаем a³ / (2b²). Подставляем значения и считаем 64 / 8 = 8.</p></details>
+</article>
+<article class="card task" id="task-39" data-id="39" data-answer="144" aria-labelledby="title-39">
+  <div class="task-head"><h3 id="title-39">Задание 39</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 39" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><mfrac><mrow><mn>36</mn><msqrt><mrow><mi>a</mi></mrow></msqrt><mo>·</mo><mn>4</mn><msqrt><mrow><mi>b</mi></mrow></msqrt></mrow><mrow><msqrt><mrow><mi>a</mi><mi>b</mi></mrow></msqrt></mrow></mfrac></mrow></math><span class="given">при <math><mrow><mi>a</mi><mo>=</mo><mn>6</mn></mrow></math>,<math><mrow><mi>b</mi><mo>=</mo><mn>2</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 39" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 39" aria-describedby="feedback-39"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-39"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 144.</strong></p><p>Так как a и b положительны, √a · √b = √(ab). Сокращаем корни, остаётся 36 · 4 = 144.</p></details>
+</article>
+<article class="card task" id="task-40" data-id="40" data-answer="7" aria-labelledby="title-40">
+  <div class="task-head"><h3 id="title-40">Задание 40</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 40" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msqrt><mrow><mn>4</mn><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>a</mi><mi>b</mi><mo>+</mo><mn>9</mn><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt></mrow></math><span class="given">при <math><mrow><mi>a</mi><mo>=</mo><mn>2</mn><mspace width="0.14em"></mspace><mfrac><mrow><mn>3</mn></mrow><mrow><mn>11</mn></mrow></mfrac></mrow></math>и<math><mrow><mi>b</mi><mo>=</mo><mfrac><mrow><mn>9</mn></mrow><mrow><mn>11</mn></mrow></mfrac></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 40" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 40" aria-describedby="feedback-40"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-40"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 7.</strong></p><p>Под корнем (2a + 3b)². Вычисляем 2a + 3b = 50/11 + 27/11 = 7. Его модуль равен 7.</p></details>
+</article>
+<article class="card task" id="task-41" data-id="41" data-answer="6" aria-labelledby="title-41">
+  <div class="task-head"><h3 id="title-41">Задание 41</h3></div>
+  <div class="ink-tools" role="group" aria-label="Инструменты задания 41" hidden>
+    <button class="btn" type="button" data-ink-tool="scroll" aria-pressed="true">Прокрутка</button>
+    <button class="btn" type="button" data-ink-tool="pen" aria-pressed="false">Ручка</button>
+    <button class="btn" type="button" data-ink-tool="marker" aria-pressed="false">Маркер</button>
+    <button class="btn" type="button" data-ink-tool="eraser" aria-pressed="false">Ластик</button>
+    <button class="btn" type="button" data-ink-action="undo" disabled>Отменить</button>
+    <button class="btn" type="button" data-ink-action="clear" disabled>Очистить рисунки</button>
+  </div>
+  <div class="ink-area condition-sheet">
+    <p>Найдите значение выражения</p>
+    <div class="expression"><math><mrow><msqrt><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>a</mi><mi>b</mi><mo>+</mo><mn>4</mn><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt></mrow></math><span class="given">при <math><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow></math>и<math><mrow><mi>b</mi><mo>=</mo><mo>−</mo><mn>4</mn></mrow></math></span></div>
+    <svg class="ink-layer" data-ink-zone="condition" aria-hidden="true"></svg>
+  </div>
+  <div class="draft-heading"><h4>Черновик</h4></div>
+  <div class="ink-area work-grid"><svg class="ink-layer" data-ink-zone="draft" aria-hidden="true"></svg></div>
+  <details class="draft"><summary>Набрать текст</summary><label><textarea aria-label="Текст черновика задания 41" placeholder="Запиши ход решения"></textarea></label></details>
+  <form class="entry" novalidate>
+    <label>Ответ<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Число" aria-label="Ответ на задание 41" aria-describedby="feedback-41"></label>
+    <button class="btn primary" type="submit">Проверить</button>
+  </form>
+  <p class="task-feedback feedback" role="status" id="feedback-41"></p>
+  <details class="solution" hidden><summary>Ответ и разбор</summary><p><strong>Ответ 6.</strong></p><p>Под корнем (a + 2b)². Получаем модуль числа 2 + 2 · (−4) = −6. Модуль равен 6.</p></details>
+</article>
+    <div class="panel result-panel"><button class="btn primary" type="button" data-check-all>Проверить всю работу</button><p class="report" role="status"></p></div>
+  </section>
+  <footer>Условия из подборки «Школково» по банку ФИПИ. Ответы, рисунки и текст черновиков сохраняются в этом браузере.<p id="storage-warning" role="status"></p></footer>
+</main>
+<script>
+const lookup = (id) => document.getElementById(id);
+const storageKey = 'igor_exam.oge_math_8.v1';
+const fresh = () => ({answers:{}, drafts:{}, checked:{}});
+let saved = fresh();
+try {
+  const stored = JSON.parse(localStorage.getItem(storageKey));
+  if (stored && stored.answers && stored.drafts && stored.checked) saved = stored;
+} catch {}
+function storeLocally(key, value) {
+  const warning = lookup('storage-warning');
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+    warning.textContent = '';
+  } catch {
+    warning.textContent = 'Браузер не смог сохранить изменения. Они могут пропасть после перезагрузки.';
+  }
+}
+function persist() { storeLocally(storageKey, saved); }
+const svgNamespace = 'http://www.w3.org/2000/svg';
+let deactivateDrawing = null;
+const inkScale = 1000;
+const inkWidths = {pen: 2.5, marker: 14};
+
+function inkFrame(layer, pictures) {
+  const bounds = layer.getBoundingClientRect();
+  const frames = [{x: 0, y: 0, width: bounds.width, height: bounds.height}];
+  for (const picture of pictures) {
+    const box = picture.getBoundingClientRect();
+    frames.push({x: box.left - bounds.left, y: box.top - bounds.top, width: box.width, height: box.height});
+  }
+  return {bounds, frames};
+}
+
+function inkPoint(point, frame) {
+  return [
+    Math.round(inkScale * (point[0] - frame.x) / frame.width),
+    Math.round(inkScale * (point[1] - frame.y) / frame.height)
+  ];
+}
+
+function inkPath(stroke, frame) {
+  return stroke.points.map(([x, y]) => [
+    frame.x + frame.width * x / inkScale,
+    frame.y + frame.height * y / inkScale
+  ]);
+}
+
+function updateInkLine(line, points) {
+  const pairs = points.length === 1 ? [...points, points[0]] : points;
+  line.setAttribute('points', pairs.map(([x, y]) => `${x.toFixed(2)},${y.toFixed(2)}`).join(' '));
+}
+
+function newInkLine(tool) {
+  const marker = tool === 'marker';
+  const line = document.createElementNS(svgNamespace, 'polyline');
+  line.setAttribute('fill', 'none');
+  line.setAttribute('stroke', marker ? '#f2b400' : '#175f9b');
+  line.setAttribute('stroke-opacity', marker ? '0.42' : '1');
+  line.setAttribute('stroke-width', inkWidths[tool]);
+  line.setAttribute('stroke-linecap', 'round');
+  line.setAttribute('stroke-linejoin', 'round');
+  return line;
+}
+
+function inkHit(points, [x, y], radius) {
+  return points.some(([ax, ay], i) => {
+    const [bx, by] = points[i + 1] || points[i];
+    const dx = bx - ax;
+    const dy = by - ay;
+    const lengthSquared = dx * dx + dy * dy;
+    const along = lengthSquared ? Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / lengthSquared)) : 0;
+    return Math.hypot(x - ax - along * dx, y - ay - along * dy) <= radius;
+  });
+}
+
+function setupDrawing(card) {
+  const key = `${storageKey}.ink.${card.dataset.id}`;
+  const tools = card.querySelector('.ink-tools');
+  const buttons = [...tools.querySelectorAll('[data-ink-tool]')];
+  const undo = tools.querySelector('[data-ink-action=undo]');
+  const clear = tools.querySelector('[data-ink-action=clear]');
+  const history = [];
+  const surfaces = [];
+  let strokes = [];
+  let tool = 'scroll';
+
+  try {
+    const previous = JSON.parse(localStorage.getItem(key));
+    if (Array.isArray(previous)) strokes = previous;
+  } catch {}
+
+  function select(nextTool) {
+    tool = nextTool;
+    card.dataset.inkMode = tool;
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.inkTool === tool));
+  }
+
+  function refreshButtons() {
+    undo.disabled = !history.length && !strokes.length;
+    clear.disabled = !strokes.length;
+  }
+
+  function remember(previous) {
+    history.push(previous);
+    if (history.length > 25) history.shift();
+    saveInk();
+  }
+
+  function saveInk() {
+    storeLocally(key, strokes);
+    refreshButtons();
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      deactivateDrawing?.();
+      select(button.dataset.inkTool);
+      deactivateDrawing = tool === 'scroll' ? null : () => select('scroll');
+    });
+  }
+
+  for (const layer of card.querySelectorAll('.ink-layer')) {
+    const zone = layer.dataset.inkZone;
+    const pictures = [...layer.parentElement.querySelectorAll('.expression math')];
+    let gesture;
+
+    function render() {
+      const {bounds, frames} = inkFrame(layer, pictures);
+      if (!bounds.width || !bounds.height) return;
+      layer.setAttribute('viewBox', `0 0 ${bounds.width} ${bounds.height}`);
+      layer.replaceChildren(...strokes.filter(stroke => stroke.zone === zone).map(stroke => {
+        const line = newInkLine(stroke.tool);
+        updateInkLine(line, inkPath(stroke, frames[stroke.anchor] || frames[0]));
+        if (stroke === gesture?.stroke) gesture.line = line;
+        return line;
+      }));
+    }
+
+    function localPoint(event, {bounds}) {
+      return [
+        Math.max(0, Math.min(bounds.width, event.clientX - bounds.left)),
+        Math.max(0, Math.min(bounds.height, event.clientY - bounds.top))
+      ];
+    }
+
+    function erase(point, frames) {
+      const originalCount = strokes.length;
+      strokes = strokes.filter(stroke => stroke.zone !== zone ||
+        !inkHit(inkPath(stroke, frames[stroke.anchor] || frames[0]), point, 10 + inkWidths[stroke.tool] / 2));
+      if (strokes.length !== originalCount) render();
+    }
+
+    function move(event) {
+      if (!gesture || gesture.id !== event.pointerId) return;
+      const point = localPoint(event, gesture.frame);
+      const distance = Math.hypot(point[0] - gesture.last[0], point[1] - gesture.last[1]);
+      if (distance < 1.5) return;
+      const {frames} = gesture.frame;
+      if (gesture.stroke) {
+        const frame = frames[gesture.stroke.anchor];
+        gesture.stroke.points.push(inkPoint(point, frame));
+        updateInkLine(gesture.line, inkPath(gesture.stroke, frame));
+      } else {
+        const steps = Math.ceil(distance / 8);
+        for (let i = 1; i <= steps; i++) {
+          erase(gesture.last.map((value, axis) => value + (point[axis] - value) * i / steps), frames);
+        }
+      }
+      gesture.last = point;
+    }
+
+    layer.addEventListener('pointerdown', event => {
+      if (tool === 'scroll' || gesture || event.button !== 0 || !event.isPrimary) return;
+      event.preventDefault();
+      layer.setPointerCapture(event.pointerId);
+      const frame = inkFrame(layer, pictures);
+      const point = localPoint(event, frame);
+      gesture = {id: event.pointerId, before: strokes.slice(), frame, last: point};
+      if (tool === 'eraser') {
+        erase(point, frame.frames);
+        return;
+      }
+      const anchor = Math.max(0, frame.frames.findIndex((region, i) => i > 0 &&
+        point[0] >= region.x && point[0] <= region.x + region.width &&
+        point[1] >= region.y && point[1] <= region.y + region.height));
+      const stroke = {tool, zone, anchor, points: [inkPoint(point, frame.frames[anchor])]};
+      strokes.push(stroke);
+      gesture.stroke = stroke;
+      render();
+    });
+
+    layer.addEventListener('pointermove', move);
+    for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) {
+      layer.addEventListener(type, event => {
+        if (!gesture || gesture.id !== event.pointerId) return;
+        if (type === 'pointerup') move(event);
+        if (gesture.stroke || gesture.before.length !== strokes.length) remember(gesture.before);
+        gesture = null;
+      });
+    }
+    const observer = new ResizeObserver(() => {
+      if (gesture) gesture.frame = inkFrame(layer, pictures);
+      render();
+    });
+    observer.observe(layer);
+    for (const picture of pictures) observer.observe(picture);
+    surfaces.push(render);
+    render();
+  }
+
+  undo.addEventListener('click', () => {
+    if (history.length) strokes = history.pop();
+    else strokes.pop();
+    for (const render of surfaces) render();
+    saveInk();
+  });
+  clear.addEventListener('click', () => {
+    const previous = strokes;
+    strokes = [];
+    for (const render of surfaces) render();
+    remember(previous);
+  });
+  tools.hidden = false;
+  refreshButtons();
+}
+
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    deactivateDrawing?.();
+    deactivateDrawing = null;
+  }
+});
+function normalizeAnswer(raw) {
+  const match = raw.trim().replace('−', '-').replace(',', '.').match(/^([+-]?)(\d*)(?:\.(\d*))?$/);
+  if (!match) return null;
+  const [, sign, units, decimals = ''] = match;
+  if (!units && !decimals) return null;
+  const integer = units.replace(/^0+/, '') || '0';
+  const fraction = decimals.replace(/0+$/, '');
+  const negative = sign === '-' && (integer !== '0' || fraction) ? '-' : '';
+  return negative + integer + (fraction ? '.' + fraction : '');
+}
+
+const cards = [...document.querySelectorAll('.task')];
+const reports = [...document.querySelectorAll('.report')];
+const answerFor = card => normalizeAnswer(saved.answers[card.dataset.id] || '');
+
+function refreshCount() {
+  lookup('progress').textContent = `Заполнено ${cards.filter(card => answerFor(card) !== null).length} из ${cards.length}`;
+}
+
+function showResult(card, status, message) {
+  const feedback = card.querySelector('.task-feedback');
+  feedback.className = `task-feedback feedback ${status}`;
+  feedback.textContent = message;
+  const solution = card.querySelector('.solution');
+  solution.hidden = status !== 'right' && status !== 'wrong';
+  if (solution.hidden) solution.open = false;
+  const jump = lookup(`jump-${card.dataset.id}`);
+  jump.dataset.status = status || (answerFor(card) !== null ? 'entered' : 'empty');
+  jump.setAttribute('aria-label', `Задание ${card.dataset.id}${message ? ', ' + message : ''}`);
+}
+
+function check(card, showInvalid = false) {
+  const answer = answerFor(card);
+  if (answer === null) {
+    if (showInvalid) showResult(card, 'invalid', 'Введи число, например 12 или 0,8.');
+    return false;
+  }
+  saved.checked[card.dataset.id] = true;
+  const right = answer === card.dataset.answer;
+  showResult(card, right ? 'right' : 'wrong', right ? 'Верно!' : 'Есть ошибка. Попробуй ещё раз или открой разбор.');
+  return right;
+}
+
+for (const card of cards) {
+  const id = card.dataset.id;
+  const field = card.querySelector('input');
+  const draft = card.querySelector('textarea');
+  field.value = saved.answers[id] || '';
+  draft.value = saved.drafts[id] || '';
+  card.querySelector('.draft').open = Boolean(draft.value);
+  setupDrawing(card);
+  draft.addEventListener('input', () => {
+    saved.drafts[id] = draft.value;
+    persist();
+  });
+  field.addEventListener('input', () => {
+    saved.answers[id] = field.value;
+    delete saved.checked[id];
+    showResult(card, '', '');
+    reports.forEach(report => { report.textContent = ''; });
+    refreshCount();
+    persist();
+  });
+  card.querySelector('.entry').addEventListener('submit', event => {
+    event.preventDefault();
+    check(card, true);
+    reports.forEach(report => { report.textContent = ''; });
+    persist();
+  });
+  if (saved.checked[id] && answerFor(card) !== null) check(card);
+  else showResult(card, '', '');
+}
+refreshCount();
+for (const button of document.querySelectorAll('[data-check-all]')) {
+  button.addEventListener('click', () => {
+    const filled = cards.filter(card => answerFor(card) !== null);
+    const right = filled.filter(card => check(card)).length;
+    let message = 'Введи хотя бы один числовой ответ.';
+    if (filled.length) {
+      message = `Верно ${right} из ${filled.length} проверенных. `;
+      message += filled.length === cards.length
+        ? 'Проверены все задания.'
+        : `Осталось заполнить ${cards.length - filled.length} из ${cards.length}.`;
+    }
+    reports.forEach(report => { report.textContent = message; });
+    persist();
+  });
+}
+
+const quiz = [
+  ['Чему равно 5⁻³ · 5⁵?', ['5²', '5⁻¹⁵', '5⁸'], 0, 'Показатели складываются. −3 + 5 = 2.'],
+  ['Чему равно (2³)⁴ / 2⁵?', ['2²', '2⁷', '2¹²'], 1, 'При возведении степени в степень показатели перемножаются. 3 · 4 − 5 = 7.'],
+  ['Найди значение √18 · √2.', ['3', '6', '36'], 1, 'Объединяем под одним корнем. √(18 · 2) = √36 = 6.'],
+  ['Найди значение (√11 − √3)(√11 + √3).', ['8', '14', '64'], 0, 'Разность квадратов даёт 11 − 3 = 8.'],
+  ['Найди значение √(a² + 6a + 9) при a = −7.', ['−4', '16', '4'], 2, 'Под корнем (a + 3)². При a = −7 получаем |−7 + 3| = 4.']
+];
+
+let quizIndex = 0;
+function renderQuiz() {
+  const [prompt, choices, key, explanation] = quiz[quizIndex];
+  const content = lookup('quiz-content');
+  const feedback = lookup('quiz-feedback');
+  const counter = document.createElement('p');
+  counter.className = 'quiz-meta';
+  counter.textContent = `Вопрос ${quizIndex + 1} из ${quiz.length}`;
+  const question = document.createElement('p');
+  question.className = 'quiz-prompt';
+  question.textContent = prompt;
+  const buttons = document.createElement('div');
+  buttons.className = 'buttons';
+  choices.forEach((choice, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'btn';
+    button.textContent = choice;
+    button.setAttribute('aria-pressed', 'false');
+    button.addEventListener('click', () => {
+      for (const other of buttons.children) other.setAttribute('aria-pressed', String(other === button));
+      feedback.className = `feedback ${index === key ? 'right' : 'wrong'}`;
+      feedback.textContent = `${index === key ? 'Верно. ' : 'Есть ошибка. '}${explanation}`;
+    });
+    buttons.append(button);
+  });
+  content.replaceChildren(counter, question, buttons);
+  feedback.textContent = '';
+  lookup('quiz-next').textContent = quizIndex === quiz.length - 1 ? 'Начать сначала' : 'Следующий вопрос';
+}
+lookup('quiz-next').addEventListener('click', () => {
+  quizIndex = (quizIndex + 1) % quiz.length;
+  renderQuiz();
+});
+renderQuiz();
+</script>
+</body>
+</html>
